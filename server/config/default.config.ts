@@ -11,5 +11,6 @@ export const productConfig = {
     password: ENV.MYSQL_PASSWORD,
     database: ENV.DATABASE_NAME,
     charset: "utf8mb4",
+    ssl: { rejectUnauthorized: true },
   },
 };
