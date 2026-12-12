@@ -11,6 +11,7 @@ app.get("/health/db", async (_, res) => {
     await query("SELECT 1");
     res.status(200).json({ status: "ok", message: "connected" });
   } catch (error) {
+    console.error(error);
     res.status(500).json({ status: "error", message: "disconnected" });
   }
 });
