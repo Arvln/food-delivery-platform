@@ -34,6 +34,7 @@ const nextConfig = {
       { protocol: "https", hostname: SPICY_ICON_SERVER_HOST },
     ],
     deviceSizes: [240, 550, 640, 750, 1080, 2880],
+    unoptimized: true,
   },
   webpack(config) {
     const rules = config.module.rules

@@ -57,7 +57,7 @@ jobs:
 
   integration-tests:
     name: Integration Tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     needs: [linting, unit-tests]
     steps:
       - uses: actions/checkout@v4
