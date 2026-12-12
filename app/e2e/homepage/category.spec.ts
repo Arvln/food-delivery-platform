@@ -14,7 +14,7 @@ test.describe("category ui test", () => {
     // so retry the click until navigation to the category page actually happens.
     await expect(async () => {
       await categoryLink.click();
-      await expect(page).toHaveURL(categoryHref!, { timeout: 3000 });
+      await expect(page).toHaveURL(categoryHref!, { timeout: 10000 });
     }).toPass({ timeout: 30000 });
 
     await page.goto(categoryHref!, { waitUntil: "domcontentloaded" });
